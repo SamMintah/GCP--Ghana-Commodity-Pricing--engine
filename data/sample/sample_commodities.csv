@@ -1,0 +1,16 @@
+commodity_id,commodity_name,category,unit_of_measure,is_active,created_date
+1,Tomatoes,Vegetables,kg,1,2024-01-01
+2,Maize,Grains,kg,1,2024-01-01
+3,Rice,Grains,kg,1,2024-01-01
+4,Yam,Tubers,kg,1,2024-01-01
+5,Cassava,Tubers,kg,1,2024-01-01
+6,Plantain,Fruits,bunch,1,2024-01-01
+7,Onions,Vegetables,kg,1,2024-01-01
+8,Pepper,Vegetables,kg,1,2024-01-01
+9,Cocoa,Cash Crops,kg,1,2024-01-01
+10,Palm Oil,Oils,litre,1,2024-01-01
+11,Groundnuts,Legumes,kg,1,2024-01-01
+12,Cowpea,Legumes,kg,1,2024-01-01
+13,Sorghum,Grains,kg,1,2024-01-01
+14,Millet,Grains,kg,1,2024-01-01
+15,Sweet Potato,Tubers,kg,1,2024-01-01
