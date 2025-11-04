@@ -1,0 +1,16 @@
+market_id,market_name,location,region,latitude,longitude,is_active,created_date
+1,Makola Market,Accra,Greater Accra,5.5500,-0.2167,1,2024-01-01
+2,Kejetia Market,Kumasi,Ashanti,6.6885,-1.6244,1,2024-01-01
+3,Tamale Central Market,Tamale,Northern,9.4034,-0.8424,1,2024-01-01
+4,Takoradi Market Circle,Takoradi,Western,4.8845,-1.7554,1,2024-01-01
+5,Cape Coast Central Market,Cape Coast,Central,5.1037,-1.2448,1,2024-01-01
+6,Bolgatanga Market,Bolgatanga,Upper East,10.7856,-0.8506,1,2024-01-01
+7,Wa Market,Wa,Upper West,10.0601,-2.5057,1,2024-01-01
+8,Ho Central Market,Ho,Volta,6.6108,0.4708,1,2024-01-01
+9,Koforidua New Juaben Market,Koforidua,Eastern,6.0898,-0.2599,1,2024-01-01
+10,Sunyani Central Market,Sunyani,Brong Ahafo,7.3386,-2.3265,1,2024-01-01
+11,Techiman Market,Techiman,Brong Ahafo,7.5931,-1.9303,1,2024-01-01
+12,Aflao Market,Aflao,Volta,6.1167,1.1833,1,2024-01-01
+13,Tema Community 1 Market,Tema,Greater Accra,5.6698,-0.0166,1,2024-01-01
+14,Obuasi Market,Obuasi,Ashanti,6.2027,-1.6640,1,2024-01-01
+15,Tarkwa Market,Tarkwa,Western,5.3006,-1.9959,1,2024-01-01
